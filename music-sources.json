@@ -1,13 +1,19 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-20",
-  "message": "豆豆音乐内置音源配置：更新 endpoint / enabled 即可热更新",
+  "message": "豆豆音乐内置音源配置：新增落月API QQ 快速直链源",
   "sources": [
     {
       "id": "joox",
       "name": "JOOX（GD音乐台）",
       "enabled": true,
       "endpoint": "https://music-api.gdstudio.xyz/api.php"
+    },
+    {
+      "id": "vkeysqq",
+      "name": "QQ音乐（落月API）",
+      "enabled": true,
+      "endpoint": "https://api.vkeys.cn/v2/music/tencent"
     },
     {
       "id": "qq",
