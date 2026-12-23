@@ -1,13 +1,19 @@
 {
-  "version": 2,
-  "updated": "2026-12-20",
-  "message": "豆豆音乐内置音源配置：新增落月API QQ 快速直链源",
+  "version": 3,
+  "updated": "2026-12-23",
+  "message": "新增酷我（星海接口）原版直链源，GD 音乐台异常时可兜底",
   "sources": [
     {
       "id": "joox",
       "name": "JOOX（GD音乐台）",
       "enabled": true,
       "endpoint": "https://music-api.gdstudio.xyz/api.php"
+    },
+    {
+      "id": "nxkw",
+      "name": "酷我（星海接口）",
+      "enabled": true,
+      "endpoint": "http://music.nxinxz.com/kw.php"
     },
     {
       "id": "vkeysqq",
